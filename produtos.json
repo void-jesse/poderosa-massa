@@ -1,0 +1,289 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Nordestino",
+      "descricao": "Massa fettuccine, queijo coalho, requeijão cremoso, charque ao molho branco.",
+      "imagem": "nordestino.png",
+      "categoria": "massa",
+      "massa_padrao": "Fettuccine",
+      "precos": {
+        "pequeno": 25,
+        "medio": 35
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Sueco",
+      "descricao": "Massa fettuccine, queijo mussarela, almôndegas ao molho rosé.",
+      "imagem": "sueco.png",
+      "categoria": "massa",
+      "massa_padrao": "Fettuccine",
+      "precos": {
+        "pequeno": 25,
+        "medio": 35
+      },
+      "molhos": [
+        "Rosé",
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Frangolino",
+      "descricao": "Massa fettuccine, queijo coalho, frango ao molho branco ou molho vermelho caseiro.",
+      "imagem": "frangolino.png",
+      "categoria": "massa",
+      "massa_padrao": "Fettuccine",
+      "precos": {
+        "pequeno": 20,
+        "medio": 30
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Carbonara",
+      "descricao": "Massa fettuccine, queijo parmesão, bacon e requeijão cremoso.",
+      "imagem": "carbonara.png",
+      "categoria": "massa",
+      "massa_padrao": "Fettuccine",
+      "precos": {
+        "pequeno": 25,
+        "medio": 35
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Italiano",
+      "descricao": "Massa penne, queijo parmesão, gorgonzola, mussarela, provolone ao molho branco.",
+      "imagem": "italiano.png",
+      "categoria": "massa",
+      "massa_padrao": "Penne",
+      "precos": {
+        "pequeno": 25,
+        "medio": 35
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Brasileirinho",
+      "descricao": "Massa espaguete, queijo coalho, salsicha ao molho branco ou molho vermelho caseiro.",
+      "imagem": "brasileirinho.png",
+      "categoria": "massa",
+      "massa_padrao": "Espaguete",
+      "precos": {
+        "pequeno": 15,
+        "medio": 25
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Bolonhesa",
+      "descricao": "Massa penne, queijo coalho, carne moída ao molho vermelho caseiro.",
+      "imagem": "bolonhesa.png",
+      "categoria": "massa",
+      "massa_padrao": "Penne",
+      "precos": {
+        "pequeno": 25,
+        "medio": 35
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Chefinho",
+      "descricao": "Massa fettuccine, queijo mussarela, camarão ao molho branco ou molho vermelho caseiro.",
+      "imagem": "chefinho.png",
+      "categoria": "massa",
+      "massa_padrao": "Fettuccine",
+      "precos": {
+        "pequeno": 25,
+        "medio": 35
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Brasão",
+      "descricao": "Massa penne, queijo mussarela, calabresa ao molho branco ou molho vermelho caseiro.",
+      "imagem": "brasao.png",
+      "categoria": "massa",
+      "massa_padrao": "Penne",
+      "precos": {
+        "pequeno": 20,
+        "medio": 30
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Baconzito",
+      "descricao": "Massa fettuccine, queijo coalho, bacon ao molho branco ou molho vermelho caseiro.",
+      "imagem": "baconzito.png",
+      "categoria": "massa",
+      "massa_padrao": "Fettuccine",
+      "precos": {
+        "pequeno": 25,
+        "medio": 35
+      },
+      "molhos": [
+        "Branco",
+        "Vermelho caseiro"
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "Sergipano",
+      "descricao": "Massa fettuccine, queijo mussarela, requeijão cremoso, toscana ao molho de mostarda e molho branco.",
+      "imagem": "sergipano.png",
+      "categoria": "massa",
+      "massa_padrao": "Fettuccine",
+      "precos": {
+        "pequeno": 20,
+        "medio": 30
+      },
+      "molhos": [
+        "Mostarda e molho branco"
+      ]
+    },
+    {
+      "id": 101,
+      "nome": "Nordestino",
+      "descricao": "Batata, charque, queijo coalho, cheddar e molho branco da casa.",
+      "imagem": "batata-nordestina.png",
+      "categoria": "batata",
+      "precos": {
+        "unico": 25
+      },
+      "molhos": []
+    },
+    {
+      "id": 102,
+      "nome": "Chefinho",
+      "descricao": "Batata, camarão, queijo mussarela, requeijão e molho branco da casa.",
+      "imagem": "batata-chefinho.png",
+      "categoria": "batata",
+      "precos": {
+        "unico": 25
+      },
+      "molhos": []
+    },
+    {
+      "id": 103,
+      "nome": "Baconzito",
+      "descricao": "Batata, bacon, cheddar, queijo mussarela e molho branco da casa.",
+      "imagem": "batata-baconzito.png",
+      "categoria": "batata",
+      "precos": {
+        "unico": 25
+      },
+      "molhos": []
+    },
+    {
+      "id": 104,
+      "nome": "Frangolino",
+      "descricao": "Batata, frango, requeijão cremoso, mussarela e molho branco da casa.",
+      "imagem": "batata-de-frango.png",
+      "categoria": "batata",
+      "precos": {
+        "unico": 20
+      },
+      "molhos": []
+    },
+    {
+      "id": 105,
+      "nome": "Pizza",
+      "descricao": "Batata, queijo, presunto e molho branco da casa.",
+      "imagem": "batata-pizza.png",
+      "categoria": "batata",
+      "precos": {
+        "unico": 20
+      },
+      "molhos": []
+    }
+  ],
+  "adicionais": [
+    {
+      "id": 1,
+      "nome": "Camarão",
+      "preco": 10
+    },
+    {
+      "id": 2,
+      "nome": "Bacon",
+      "preco": 10
+    },
+    {
+      "id": 3,
+      "nome": "Charque",
+      "preco": 10
+    },
+    {
+      "id": 4,
+      "nome": "Queijos",
+      "preco": 10
+    },
+    {
+      "id": 5,
+      "nome": "Frango",
+      "preco": 8
+    },
+    {
+      "id": 6,
+      "nome": "Cheddar",
+      "preco": 8
+    },
+    {
+      "id": 7,
+      "nome": "Requeijão",
+      "preco": 8
+    }
+  ],
+  "tiposMassa": [
+    "Fettuccine",
+    "Penne",
+    "Espaguete"
+  ],
+  "bebidas": [
+    {
+      "id": 201,
+      "nome": "Refrigerante lata",
+      "preco": 6
+    },
+    {
+      "id": 202,
+      "nome": "Refrigerante 1 litro",
+      "preco": 11
+    }
+  ]
+}

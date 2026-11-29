@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#180707">
+  <meta name="description" content="Confira o cardápio da Poderosa Massa e faça seu pedido pelo WhatsApp.">
+  <title>Poderosa Massa | Cardápio</title>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <img src="static/img/logo-poderosa-massa.jpg" alt="Logo Poderosa Massa">
+      <div><p>O melhor delivery de massas</p><h1>PODEROSA <span>MASSA</span></h1></div>
+    </div>
+    <a href="#carrinho" class="atalho-carrinho">Meu pedido <strong id="contador-carrinho">0</strong></a>
+  </header>
+  <main>
+    <section class="apresentacao">
+      <p class="chamada">O melhor delivery de massas</p>
+      <h2>Nosso <span>Cardápio</span></h2>
+      <p>Escolha seus favoritos!</p>
+    </section>
+    <section class="secao-cardapio">
+      <div class="titulo-secao"><div><p class="sobretitulo">PODEROSA MASSA</p><h2>Nossas massas</h2></div><span class="quantidade-produtos" id="quantidade-massas"></span></div>
+      <div class="grade-produtos" id="grade-massas"></div>
+    </section>
+    <section class="secao-cardapio">
+      <div class="titulo-secao"><div><p class="sobretitulo">BATATAS RECHEADAS</p><h2>Batatas</h2></div><span class="quantidade-produtos" id="quantidade-batatas"></span></div>
+      <div class="grade-produtos" id="grade-batatas"></div>
+    </section>
+    <section class="secao-extras">
+      <div class="titulo-secao"><div><p class="sobretitulo">DO SEU JEITO</p><h2>Porções extras</h2></div></div>
+      <div class="lista-extras" id="resumo-extras"></div>
+      <p class="aviso-troca">As massas podem ser substituídas pelo cliente.</p>
+      <p class="texto-ajuda">Opções: Fettuccine, Penne e Espaguete.</p>
+    </section>
+    <section class="secao-extras">
+      <div class="titulo-secao"><div><p class="sobretitulo">PARA ACOMPANHAR</p><h2>Bebidas</h2></div></div>
+      <div class="lista-extras" id="lista-bebidas"></div>
+    </section>
+    <section class="secao-carrinho" id="carrinho">
+      <div class="titulo-secao"><div><p class="sobretitulo">QUASE LÁ</p><h2>Seu pedido</h2></div></div>
+      <div id="itens-carrinho"><p class="carrinho-vazio">Seu carrinho ainda está vazio.</p></div>
+      <div class="linha-total"><span>Total dos produtos</span><strong id="valor-total">R$ 0,00</strong></div>
+      <form id="form-finalizacao">
+        <h3>Dados para entrega</h3>
+        <label>Seu nome<input type="text" id="nome" placeholder="Como podemos chamar você?" required></label>
+        <label>Endereço completo<textarea id="endereco" placeholder="Rua, número, bairro e cidade" required></textarea></label>
+        <label>Ponto de referência<input type="text" id="referencia" placeholder="Opcional"></label>
+        <label>Observações<textarea id="observacoes" placeholder="Alguma informação adicional?"></textarea></label>
+        <p class="nota-entrega">A taxa de entrega e a forma de pagamento serão confirmadas pelo WhatsApp.</p>
+        <button type="submit" class="botao-whatsapp">Enviar pedido pelo WhatsApp ↗</button>
+        <p id="mensagem-erro" role="alert"></p>
+      </form>
+    </section>
+  </main>
+  <dialog id="modal-personalizacao">
+    <form id="form-personalizacao">
+      <div class="modal-topo"><div><p class="sobretitulo">MONTE SEU PEDIDO</p><h2 id="modal-nome-produto"></h2></div><button type="button" id="fechar-modal" class="fechar-modal" aria-label="Fechar">×</button></div>
+      <p id="modal-descricao"></p>
+      <fieldset id="area-tamanho"><legend>Escolha o tamanho</legend>
+        <label><input type="radio" name="tamanho" value="pequeno" checked> Pequeno <strong id="preco-pequeno"></strong></label>
+        <label><input type="radio" name="tamanho" value="medio"> Médio <strong id="preco-medio"></strong></label>
+      </fieldset>
+      <label class="campo-modal" id="area-tipo-massa">Tipo de massa<select id="tipo-massa" required></select></label>
+      <div id="area-molhos"></div>
+      <fieldset><legend>Porções extras</legend><div id="lista-adicionais"></div></fieldset>
+      <label class="campo-modal">Quantidade<input type="number" id="quantidade" value="1" min="1" max="20" required></label>
+      <div class="resumo-modal"><span>Subtotal</span><strong id="subtotal-modal">R$ 0,00</strong></div>
+      <button type="submit" class="botao-whatsapp">Adicionar ao carrinho</button>
+    </form>
+  </dialog>
+  <dialog id="modal-bebida">
+  <form id="form-bebida">
+    <div class="modal-topo">
+      <div>
+        <p class="sobretitulo">PARA ACOMPANHAR</p>
+        <h2 id="nome-bebida"></h2>
+      </div>
+
+      <button
+        type="button"
+        id="fechar-modal-bebida"
+        class="fechar-modal"
+        aria-label="Fechar"
+      >×</button>
+    </div>
+
+    <p id="preco-bebida" class="descricao-bebida"></p>
+
+    <fieldset>
+      <legend>Escolha o sabor</legend>
+      <div id="opcoes-sabores"></div>
+    </fieldset>
+
+    <div class="resumo-modal">
+      <span>Valor</span>
+      <strong id="valor-bebida"></strong>
+    </div>
+
+    <button type="submit" class="botao-whatsapp">
+      Adicionar ao carrinho
+    </button>
+  </form>
+</dialog>
+  <footer><img src="static/img/logo-poderosa-massa.jpg" alt="Logo Poderosa Massa"><p>Poderosa Massa</p><small>O melhor delivery de massas</small></footer>
+  <script src="static/js/carrinho.js"></script>
+</body>
+</html>
