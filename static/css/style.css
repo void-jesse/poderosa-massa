@@ -1078,3 +1078,99 @@ footer p {
         padding: 18px;
     }
 }
+
+/* ==========================================
+   CORREÇÃO DO VISUAL DOS PRODUTOS NO CELULAR
+========================================== */
+
+@media (max-width: 600px) {
+
+    .grade-produtos {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card-produto {
+        display: grid;
+        grid-template-columns: 1fr !important;
+        width: 100%;
+        min-height: auto;
+        overflow: hidden;
+    }
+
+    .imagem-produto {
+        width: 100%;
+        height: 230px;
+        min-height: 230px;
+        overflow: hidden;
+    }
+
+    .imagem-produto img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .conteudo-produto {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        width: 100%;
+        min-width: 0;
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .conteudo-produto h3 {
+        margin: 0;
+        font-size: 21px;
+        line-height: 1.3;
+        overflow-wrap: break-word;
+    }
+
+    .conteudo-produto p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .precos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 5px 0;
+        padding-top: 5px;
+    }
+
+    .precos span {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .botao-adicionar {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+/* Ajuste para celulares muito estreitos */
+@media (max-width: 360px) {
+
+    .imagem-produto {
+        height: 200px;
+        min-height: 200px;
+    }
+
+    .conteudo-produto {
+        padding: 13px;
+    }
+
+    .conteudo-produto h3 {
+        font-size: 19px;
+    }
+}
