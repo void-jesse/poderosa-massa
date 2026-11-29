@@ -537,7 +537,7 @@ document.getElementById('form-finalizacao').addEventListener(
     }
 
     window.open(
-      `https://wa.me/557996630127?text=${encodeURIComponent(mensagem)}`,
+      `https://wa.me/557999209884?text=${encodeURIComponent(mensagem)}`,
       '_blank'
     );
   }
